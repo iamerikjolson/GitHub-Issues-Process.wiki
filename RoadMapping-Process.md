@@ -1,9 +1,9 @@
-# Array Digital Requirements Process
+# RoadMapping Process
 
 ##Purpose
 Effectively understand the needs and wants of our clients before we commit to a contract. At the same time it allows clients to truly understand their own requirements by having to explain them to someone that has no prior insight into the project.
 
-###Product of RoadMapping
+###Deliverables
 1. Visual Prototypes
 2. Diagram of Technical Architecture needed
 3. RoadMapping Document including a lists of issues, risks, assumptions, and features

@@ -1,6 +1,6 @@
 # Array Digital Requirements Process
 
-##RoadMapping:
+##Purpose
 Effectively understand the needs and wants of our clients before we commit to a contract. At the same time it allows clients to truly understand their own requirements by having to explain them to someone that has no prior insight into the project.
 
 ###Product of RoadMapping
@@ -8,7 +8,7 @@ Effectively understand the needs and wants of our clients before we commit to a 
 2. Diagram of Technical Architecture needed
 3. RoadMapping Document including a lists of issues, risks, assumptions, and features
 
-###Elements
+###Process
 Meeting 1: Overview discussion of the background of the business/project where we nail down the required objective
 
 Meeting 2: Review first draft of prototypes, issues, risks, assumptions and diagram of technical architecture needed based on the original meeting and research

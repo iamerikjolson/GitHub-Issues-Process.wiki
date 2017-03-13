@@ -1,7 +1,10 @@
-# RoadMapping Process
+#Array Digital Requirements process
+Our Requirements process is essential is ensuring quality work to our clients.
+1. Roadmapping
+2. Detailed Projects Requirements
 
-##Purpose
-Effectively understand the needs and wants of our clients before we commit to a contract. At the same time it allows clients to truly understand their own requirements by having to explain them to someone that has no prior insight into the project.
+##RoadMapping
+This allows us to effectively understand the needs and wants of our clients before we commit to a scope of work. At the same time it allows clients to truly understand their own requirements and needs by having to explain them to someone that has no prior insight into the project
 
 ###Deliverables
 1. Visual Prototypes
@@ -23,8 +26,7 @@ https://drive.google.com/drive/folders/0B1JCzWweRTu_SFFCVFRYYUoyR0U
 ## Project Requirement Document (PRD)
 Once a project contract as begun, take the RoadMapping document and start filling out the detailed requirements.
 
-###
-Individual Requirements
+###Individual Requirements
 Requirement names in the format, "[Noun] - [Action]". Ex: "Users - Add/Edit"
 The client signs off on v1 of the PRD. Save a PDF signed copy in the project folder in Google Drive with the intent that it is "frozen" and will not be modified. Number it version v1.0.
 Create one GH issue per requirement.
@@ -40,7 +42,7 @@ Assign issues to each milestone.
 Use milepost to create an overall project schedule. Send to the team and client.
 Versioning the PRD
 
-##Changelog
+###Changelog
 If a change is needed then a decision needs to be made whether the change should affect the code currently being developed.
 
 ###If yes = Minor PRD versioning (e.g, v1.1)

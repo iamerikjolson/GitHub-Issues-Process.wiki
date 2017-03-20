@@ -5,7 +5,6 @@ Our Requirements process is essential is ensuring quality work to our clients. I
 2. Detailed Projects Requirements
 
 ## RoadMapping
-We start by simply meeting with you to recognize what you
 
 ### Deliverables
 1. Visual Prototypes
@@ -25,7 +24,7 @@ https://drive.google.com/drive/folders/0B1JCzWweRTu_SFFCVFRYYUoyR0U
 
 
 ## Project Requirement Document (PRD)
-Once a project contract as begun, take the RoadMapping document and start filling out the detailed requirements.
+Once a project contract has begun, take the RoadMapping document and start filling out the detailed requirements.
 
 ###Individual Requirements
 Requirement names in the format, "[Noun] - [Action]". Ex: "Users - Add/Edit"

@@ -1,24 +1,25 @@
-#Array Digital Requirements process
-Our Requirements process is essential is ensuring quality work to our clients.
+# Array Digital Requirements process
+Our Requirements process is essential is ensuring quality work to our clients. It allows us to effectively understand the needs and wants of our clients so we create a quality scope of work. At the same time it allows clients to truly understand their own requirements and needs by having to explain them to someone that has no prior insight into the project. Our process consist of two phase:
+
 1. Roadmapping
 2. Detailed Projects Requirements
 
-##RoadMapping
-This allows us to effectively understand the needs and wants of our clients before we commit to a scope of work. At the same time it allows clients to truly understand their own requirements and needs by having to explain them to someone that has no prior insight into the project
+## RoadMapping
+We start by simply meeting with you to recognize what you
 
-###Deliverables
+### Deliverables
 1. Visual Prototypes
 2. Diagram of Technical Architecture needed
 3. RoadMapping Document including a lists of issues, risks, assumptions, and features
 
-###Process
+### Process
 Meeting 1: Overview discussion of the background of the business/project where we nail down the required objective
 
-Meeting 2: Review first draft of prototypes, issues, risks, assumptions and diagram of technical architecture needed based on the original meeting and research
+Meeting 2: Review first draft of prototypes, issues, risks, assumptions, and features list needed based on the original meeting and research.
 
 Meeting 3: Final review of the prototypes and full roadmapping document including features lists
 
-##Beginning a RoadMapping Document:
+## Beginning a RoadMapping Document:
 Open the road mapping Document in the Template folder in the Company Google drive:
 https://drive.google.com/drive/folders/0B1JCzWweRTu_SFFCVFRYYUoyR0U
 
@@ -42,10 +43,10 @@ Assign issues to each milestone.
 Use milepost to create an overall project schedule. Send to the team and client.
 Versioning the PRD
 
-###Changelog
+### Change Log
 If a change is needed then a decision needs to be made whether the change should affect the code currently being developed.
 
-###If yes = Minor PRD versioning (e.g, v1.1)
+### If yes = Minor PRD versioning (e.g, v1.1)
 
 Update the previously approved PRD (e.g. v1.0) by:
 
@@ -54,7 +55,7 @@ Annotate change in the revision log. A revision log is only needed after the PRD
 Annotate the current version on the cover page
 Update the file name of the Google Doc (not the PDF) to the new version number.
 
-###If no = Major PRD version (eg v2.0)
+### If no = Major PRD version (eg v2.0)
 
 Create a copy of the Google Doc PRD and use it as the basis for documenting the future changes.
 
